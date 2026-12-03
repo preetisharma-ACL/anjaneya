@@ -269,7 +269,7 @@ export function Footer() {
               © {copyrightYear} Anjaneya Global Realty. All rights reserved. | Empowering Smart Real Estate Decisions.
             </p>
             <p className="text-negative opacity-50 text-xs">
-              © {copyrightYear}{" "}
+              Designed &amp; Developed by{" "}
               <a
                 href="https://aajneeti.social/"
                 target="_blank"
@@ -278,7 +278,6 @@ export function Footer() {
               >
                 Aajneeti Connect Ltd
               </a>
-              . Designed &amp; Developed by Aajneeti Connect Ltd.
             </p>
           </div>
           <div className="flex items-center text-xs gap-24 flex-wrap">
