@@ -264,22 +264,17 @@ export function Footer() {
 
         {/* ── Bottom Bar ── */}
         <div className="pt-32 border-t border-negative/10 flex flex-col md:flex-row justify-between items-center gap-24">
-          <div className="flex flex-col gap-4 text-center md:text-left">
-            <p className="text-negative opacity-50 text-xs">
-              © {copyrightYear} Anjaneya Global Realty. All rights reserved. | Empowering Smart Real Estate Decisions.
-            </p>
-            <p className="text-negative opacity-50 text-xs">
-              Designed &amp; Developed by{" "}
-              <a
-                href="https://aajneeti.social/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-surface-primary transition-colors underline-offset-2 hover:underline"
-              >
-                Aajneeti Connect Ltd
-              </a>
-            </p>
-          </div>
+          <p className="text-negative/50 text-xs">
+            © {copyrightYear} Anjaneya Global Realty. All rights reserved. | Empowering Smart Real Estate Decisions. | Developed by{" "}
+            <a
+              href="https://aajneeti.social/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-surface-primary font-medium underline-offset-2 hover:underline"
+            >
+              Aajneeti Connect Ltd
+            </a>
+          </p>
           <div className="flex items-center text-xs gap-24 flex-wrap">
             <Link
               to="/privacy-policy"
